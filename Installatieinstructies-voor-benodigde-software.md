@@ -1,0 +1,38 @@
+## Installeer LAMP of XAMPP
+Volgens mij heb je die namelijk nog steeds nodig, maar dat weet ik niet zeker.
+Het is basically een virtual server waarop je website-dingen kan testen.
+Voor Windows is [XAMPP](https://www.apachefriends.org/download.html) de beste optie.
+Voor Linux werkt Lamp het beste en is dit een awesome tutorial: http://howtoubuntu.org/how-to-install-lamp-on-ubuntu (phpmyadmin kun je los installeren via apt en vervolgens moet je even een symlink aanmaken in je /var/www(/html) folder naar je phpmyadmin folder)
+Als PHP niet standaard in je $PATH komt, mag je dat zelf nog even toevoegen. 
+
+## Installeer node.js
+node.js is nodig voor PhoneGap
+Op sommige linux's kan installeren door `sudo apt-get install node.js` te typen.
+Als dat niet werkt, is deze site handig: [https://nodejs.org/download/](https://nodejs.org/download/)
+
+## Installeer PhoneGap
+Zorg dat je [npm](https://www.npmjs.com/) (package manager voor JavaScript) hebt geinstalleerd en kijk dan op [https://nodejs.org/download/](https://nodejs.org/download/)
+
+## Optioneel: Installeer Android SDK als je PhoneGap wilt testen op je Android
+Zoek zelf lekker uit.
+
+## Installeer Ripple in Chrome
+[Ripple for Chrome installatieinstructies](http://lmgtfy.com/?q=ripple+for+chrome)
+
+## Installeer Ruby
+Op meeste Unix-systemen standaard geinstalleerd. Op Windows is alles kut, dus dat mag je zelf uitzoeken.
+
+## Installeer SASS
+Syntactically Awesome Style Sheets. Want dat gebruiken we. Echt.
+[Dit is echt gewoon Google gebruiken, maar ik ben toch bezig](http://sass-lang.com/install)
+
+## Installeer Ionic
+http://ionicframework.com/getting-started/
+
+## Starten en testen
+Pull de app van Github.
+Open een terminal en navigeer naar de appcki directory
+Type `ionic serve --lab`
+Dat start een browser die je laat zien hoe het er uit ziet op iOS en Android.
+Open je favoriete text editor (die niet rich is. Jongens, we kunnen allemaal programmeren. Gebruik gewoon geen Microsoft Word voor dit soort dingen) en begin dingen te editten. Zodra je een HTML-bestand aanpast refresht ionic je preview automatisch (bij mij iig).
+
