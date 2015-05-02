@@ -34,6 +34,9 @@ Wanneer je de volgende foutmelding krijgt:
 /usr/bin/env: node: No such file or directory` 
 Maak dan een symlink van /usr/bin/nodejs naar /usr/bin/node: `ln -s /usr/bin/nodejs /usr/bin/node`
 
+## config.js
+Vergeet niet het bestand `config.js` aan te passen. Deze komt in de map `www/js` naast het `config_example.js` bestand te staan. Wat de inhoudt van dit bestand is, kan je vinden in de mail van Tim van 27 februari 2015
+
 ## Starten en testen
 Pull de app van Github.
 Open een terminal en navigeer naar de appcki directory
