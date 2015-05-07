@@ -40,7 +40,7 @@ Vergeet niet het bestand `config.js` aan te passen. Deze komt in de map `www/js`
 ## Starten en testen
 Pull de app van Github.
 Open een terminal en navigeer naar de appcki directory
-Type `ionic serve --lab` Je krijgt dan een inlogscherm te zien. Wil je kunnen inloggen zie dan de mail van Tim van 05 mei februari 2015.
+Type `ionic serve --lab` Je krijgt dan een inlogscherm te zien. Wil je kunnen inloggen zie dan de mail van Tim van 05 mei 2015.
 
 Dat start een browser die je laat zien hoe het er uit ziet op iOS en Android.
 Open je favoriete text editor (die niet rich is. Jongens, we kunnen allemaal programmeren. Gebruik gewoon geen Microsoft Word voor dit soort dingen) en begin dingen te editten. Zodra je een HTML-bestand aanpast refresht ionic je preview automatisch (bij mij iig).
