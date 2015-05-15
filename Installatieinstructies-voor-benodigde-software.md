@@ -28,6 +28,7 @@ Syntactically Awesome Style Sheets. Want dat gebruiken we. Echt.
 
 Ionic heeft een ingebouwde sass compile functie zodat je je geen zorgen meer hoeft te maken over SASS. Volg de installatie-instructies op deze shizzle als je klaar bent met de rest van deze tutorial volgen:
 https://github.com/driftyco/ionic-cli#using-sass
+Hopen dat het goed gaat en zo niet, instructies in je terminal volgen en hopen dat het *dan* goed gaat. Vergeet sudo niet waar nodig!
 
 ## Installeer Ionic
 http://ionicframework.com/getting-started/
