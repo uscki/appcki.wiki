@@ -26,6 +26,9 @@ Op meeste Unix-systemen standaard geinstalleerd. Op Windows is alles kut, dus da
 Syntactically Awesome Style Sheets. Want dat gebruiken we. Echt.
 [Dit is echt gewoon Google gebruiken, maar ik ben toch bezig](http://sass-lang.com/install)
 
+Ionic heeft een ingebouwde sass compile functie zodat je je geen zorgen meer hoeft te maken over SASS. Volg de installatie-instructies op deze shizzle als je klaar bent met de rest van deze tutorial volgen:
+https://github.com/driftyco/ionic-cli#using-sass
+
 ## Installeer Ionic
 http://ionicframework.com/getting-started/
 Bij de installatie op Ubuntu kan het zijn dat ionic dan nog niet werkt.
