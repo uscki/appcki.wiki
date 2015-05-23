@@ -21,6 +21,7 @@ Zoek zelf lekker uit.
 
 ## Installeer Ruby
 Op meeste Unix-systemen standaard geinstalleerd. Op Windows is alles kut, dus dat mag je zelf uitzoeken.
+Of luister naar de geweldige Niels en download het [hier](http://rubyinstaller.org/downloads/)
 
 ## Installeer SASS
 Syntactically Awesome Style Sheets. Want dat gebruiken we. Echt.
