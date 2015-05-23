@@ -7,7 +7,7 @@ Als PHP niet standaard in je $PATH komt, mag je dat zelf nog even toevoegen.
 
 ## Installeer node.js
 node.js is nodig voor PhoneGap
-Op sommige linux's kan installeren door `sudo apt-get install node.js` te typen.
+Op sommige linux's kan installeren door `sudo apt-get install node.js` te typen. Windowsgebruikers kunnen dit commando zonder 'sudo' gebruiken voor hetzelfde resultaat.
 Als dat niet werkt, is deze site handig: [https://nodejs.org/download/](https://nodejs.org/download/)
 
 ## Installeer PhoneGap
