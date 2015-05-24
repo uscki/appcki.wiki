@@ -1,1 +1,2 @@
-Custom footer bitches
+Disclaimer (voornamelijk voor Niels):
+Alles wat ik weet komt ook gewoon van Google. Als iets niet werkt, gebruik dan je gezonde verstand en, je raadt het al, Google. Kom op man, dit zou second nature moeten zijn.
