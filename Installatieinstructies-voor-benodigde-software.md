@@ -21,6 +21,7 @@ Wanneer je de volgende foutmelding krijgt:
 `$ ionic serve --lab
 /usr/bin/env: node: No such file or directory` 
 Maak dan een symlink van /usr/bin/nodejs naar /usr/bin/node: `ln -s /usr/bin/nodejs /usr/bin/node`
+Werkt de command 'npm' niet? Voeg ';C:\Program Files\nodejs\' toe aan de PATH-variabele in user variables.
 
 ## Installeer PhoneGap
 Zorg dat je [npm](https://www.npmjs.com/) (package manager voor JavaScript) hebt geinstalleerd en kijk dan op [https://nodejs.org/download/](https://nodejs.org/download/)
