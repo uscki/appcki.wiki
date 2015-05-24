@@ -1,3 +1,8 @@
+## Edit:
+http://blog.ionic.io/view-app-is-alive/
+How 'bout that
+
+
 Ok. Ik schrijf deze wiki terwijl ik nog aan het aankloten ben, maar ik ben inmiddels 2 errors verder, dus voor ik het vergeet. Ik weet niet of elke stap die ik hier op schrijf strikt noodzakelijk is, want ik heb bepaalde dingen gedaan die niet werkten en toen nieuwe dingen geprobeerd waarna het wel werkte, zonder die eerste dingen ongedaan te maken. Feel free to het zelf proberen.
 
 ### Klaarmaken van je Android Phone
