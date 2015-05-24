@@ -1,3 +1,7 @@
+## Setup de werkfolder
+Maak een folder aan waar je de app wil hebben en pull hiernaar de app van github.
+Run alle command prompts vanaf nu vanuit de hoofdfolder van de app.
+
 ## Installeer LAMP of XAMPP
 Volgens mij heb je die namelijk nog steeds nodig, maar dat weet ik niet zeker.
 Het is basically een virtual server waarop je website-dingen kan testen.
@@ -35,11 +39,10 @@ Of luister naar de geweldige Niels en download het [hier](http://rubyinstaller.o
 Syntactically Awesome Style Sheets. Want dat gebruiken we. Echt.
 [Dit is echt gewoon Google gebruiken, maar ik ben toch bezig](http://sass-lang.com/install)
 
-Zorg dat je op dit punt in de directory van de app zit :D
-
 Ionic heeft een ingebouwde sass compile functie zodat je je geen zorgen meer hoeft te maken over SASS. Volg de installatie-instructies op deze shizzle als je klaar bent met de rest van deze tutorial volgen:
 https://github.com/driftyco/ionic-cli#using-sass
 Hopen dat het goed gaat en zo niet, instructies in je terminal volgen en hopen dat het *dan* goed gaat. Vergeet sudo niet waar nodig!
+Lukt dit nog niet? Uninstall nodejs (google even voor hoe je dit volledig doet) en installeer nodejs 0.10.36.
 
 ## config.js
 Vergeet niet het bestand `config.js` aan te passen. Deze komt in de map `www/js` naast het `config_example.js` bestand te staan. Wat de inhoudt van dit bestand is, kan je vinden in de mail van Tim van 27 februari 2015
