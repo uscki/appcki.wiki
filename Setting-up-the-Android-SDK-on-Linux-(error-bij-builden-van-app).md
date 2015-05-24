@@ -63,6 +63,7 @@ Dit vertelt mij dat mijn telefoon android-22 is en dat ik packages moet download
 
 Run die command die zij je geven, zodat je de GUI van de sdk geopend krijgt. Selecteer hierin alle android versies die je wil testen en klik op installeren. Eventueel kan je later nog toevoegen, maar dat is aan jou.
 
-
+### I give up
+Als iemand weet hoe je dit af kan maken, do tell. Until then, osX is waarschijnlijk beste optie.
 
 
