@@ -14,21 +14,6 @@ Download the Android SDK Tools (je hebt niet de hele studio nodig, alleen de too
 Pak het bestand uit op een chille plek waar die blijft staan (niet /tmp dus). Bij mij staan de mappen `add-ons`, `platforms` en `tools` in `~/Android-SDK/`
 Onthoudt dat pad in ieder geval wel.
 
-<begin stap waar het nog niet werkte, maar waarvan ik niet weet of het niet nodig is>
-Open `~/.bashrc` als sudo in je favoriete text-editor en voeg daaraan de volgende regels toe aan het eind
-```
-# Add android sdk to path
-export ANDROID_HOME=~/Android-SDK/sdk
-export PATH=${PATH}:~/Android-SDK/sdk/tools
-export PATH=${PATH}:~/Android-SDK/sdk/platform-tools
-```
-
-Installeer extra tools:
-```
-sudo apt-get install lib32stdc++6
-```
-</stap waar het nog niet werkte, maar waarvan ik niet weet of het niet nodig is>
-
 Open `~/.profile` met je favoriete text editor als sudo again. Voeg de volgende regels toe aan het eind:
 
 ```
@@ -38,6 +23,12 @@ export PATH=$PATH:$ANDROID_HOME/tools:$ANDROID_HOME/platforms-tools
 export PATH=$PATH:$NODE_PATH/bin
 ```
 
+Installeer een shitload aan 32-bit libraries als je een 64-bit machine hebt:
+```
+sudo apt-get install lib32stdc++6
+sudo apt-get install lib32z1 lib32z1-dev
+sudo apt-get install -y libc6:i386 libgcc1:i386 libstdc++6:i386 libz1:i386
+```
 Herstart PC.
 
 ### Poging doen tot runnen
@@ -68,7 +59,12 @@ Dit vertelt mij dat mijn telefoon android-22 is en dat ik packages moet download
 
 Run die command die zij je geven, zodat je de GUI van de sdk geopend krijgt. Selecteer hierin alle android versies die je wil testen en klik op installeren. Eventueel kan je later nog toevoegen, maar dat is aan jou.
 
-### I give up
-Als iemand weet hoe je dit af kan maken, do tell. Until then, osX is waarschijnlijk beste optie.
-
+### Build and run
+```ionic run android```
+Dit zou hem automatisch moeten builden (= compilen). Als dat niet zo is, 
+```
+ionic build android
+ionic run android
+```
+Ik krijg nu een succes message, maar op m'n telefoon gebeurt nog geen fuck. Dat gaan we nu uitzoeken
 
