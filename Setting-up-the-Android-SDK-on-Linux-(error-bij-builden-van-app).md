@@ -57,7 +57,7 @@ You will require:
 2. "Android SDK Platform-tools (latest)
 3. "Android SDK Build-tools" (latest)
 ```
-Dit vertelt mij dat mijn telefoon android-22 is en dat ik packages moet downloaden.
+Ionic heeft android-22 nodig om te kunnen werken, omdat het daarop gebaseerd is. Deze tools moet je dus nog installeren.
 
 Run die command die zij je geven, zodat je de GUI van de sdk geopend krijgt. Selecteer hierin alle android versies die je wil testen en klik op installeren. Eventueel kan je later nog toevoegen, maar dat is aan jou.
 
@@ -68,5 +68,5 @@ Dit zou hem automatisch moeten builden (= compilen). Als dat niet zo is,
 ionic build android
 ionic run android
 ```
-Resulting APK staat in platforms/android/build/outputs/apk (gebruik debug.apk of debug-unaligned.apk; ik heb het verschil niet kunnen ontdekken).
+Resulting APK staat in platforms/android/build/outputs/apk (gebruik android-debug.apk of android-debug-unaligned.apk; ik heb het verschil niet kunnen ontdekken).
 
