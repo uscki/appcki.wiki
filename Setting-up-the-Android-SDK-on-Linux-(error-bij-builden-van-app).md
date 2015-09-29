@@ -8,6 +8,8 @@ Ik weet niet of elke stap die ik hier op schrijf strikt noodzakelijk is, want ik
 ### Klaarmaken van je Android Phone
 Zet `debugging via USB` aan via settings --> applications --> development --> USB Debugging
 
+Met Android versies hoger dan 5.0 moet je eerst naar Settings --> About phone en daar 7 keer op Android version klikken om developer mode te activeren. Hierna kun je naar Settings --> Developer options --> USB Debugging en deze activeren.
+
 ### Opzetten
 Download the Android SDK Tools (je hebt niet de hele studio nodig, alleen de tools). Dit is een .tar.gz file, which is nice. 
 
